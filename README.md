@@ -66,11 +66,11 @@
 ### 📝 Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [多模态 PRM 与基准](https://blog.yokumi.cn/posts/llm/multimodal-prm-and-benchmark/)
+- [文本域 PRM 基础](https://blog.yokumi.cn/posts/llm/text-prm-basics/)
 - [macOS 27 上的 iOS 自签链路](https://blog.yokumi.cn/posts/ios-self-signing-chain/)
 - [2026.5 Live Repo](https://blog.yokumi.cn/posts/2026-5-live-repo/)
 - [MCP vs. Skill 旧瓶装新酒这一块](https://blog.yokumi.cn/posts/notes-about-anthropic-mcp-skill/)
-- [浅谈编译原理——语法制导翻译篇](https://blog.yokumi.cn/posts/notes-about-syntax-directed-translation/)
-- [第一台 VPS 折腾小记](https://blog.yokumi.cn/posts/my-first-vps-setup-journey/)
 <!-- BLOG-POST-LIST:END -->
 
 ### ⏳ Coding Stats
